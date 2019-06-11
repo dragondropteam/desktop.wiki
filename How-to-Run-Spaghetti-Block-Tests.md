@@ -13,15 +13,6 @@ automated testing of block creation and movement.
 3.  Navigate to the following URL in your web
     browser  <http://localhost:5000/desktop/tests/playground.html>
 
-  
 
-## Related articles
-
--   Page:
-
-    [Run Block Spaghetti
-    Tests](/wiki/spaces/DPM/pages/583630849/Run+Block+Spaghetti+Tests)
-
-  
 
   
