@@ -1,0 +1,34 @@
+{
+    "tags": {
+        "allowUnknownTags": true,
+        "dictionaries": ["jsdoc","closure"]
+    },
+    "source": {
+        "include": ["dragondrop/desktop"],
+        "exclude": [
+            "dragondrop/desktop/ace-builds",
+            "dragondrop/desktop/app",
+			"dragondrop/desktop/arduino_core/libraries",
+			"dragondrop/desktop/blockly/closure-library",
+			"dragondrop/desktop/build",
+			"dragondrop/desktop/GoldenLayout",
+			"dragondrop/desktop/i18n",
+			"dragondrop/desktop/node_modules",
+			"dragondrop/desktop/serial_monitor",
+			"dragondrop/desktop/static",
+			"dragondrop/desktop/test",
+			"dragondrop/desktop/window_manager"
+        ],
+        "includePattern": ".+\\.js(doc)?$",
+        "excludePattern": "(^|\\/|\\\\)_"
+    },
+    "plugins": [],
+    "templates": {
+        "cleverLinks": false,
+        "monospaceLinks": false
+    },
+	"opts": {
+		"recurse":true,
+		"destination": "dragondrop_docs"
+	}
+}

@@ -1,0 +1,64 @@
+{
+    "tags": {
+        "allowUnknownTags": true,
+        "dictionaries": ["jsdoc","closure"]
+    },
+    "source": {
+        "include": [
+			"dragondrop/desktop/blockly/src/generators/javascript/phaser.js",
+			"dragondrop/desktop/blockly/src/generators/javascript/phaser_camera.js",
+			"dragondrop/desktop/blockly/src/generators/javascript/phaser_game.js",
+			"dragondrop/desktop/blockly/src/generators/javascript/phaser_geometry.js",
+			"dragondrop/desktop/blockly/src/generators/javascript/phaser_graphics.js",
+			"dragondrop/desktop/blockly/src/generators/javascript/phaser_input.js",
+			"dragondrop/desktop/blockly/src/generators/javascript/phaser_objects.js",
+			"dragondrop/desktop/blockly/src/generators/javascript/phaser_physics.js",
+			"dragondrop/desktop/blockly/src/generators/javascript/phaser_sound.js",
+			"dragondrop/desktop/blockly/src/generators/javascript/phaser_utility.js",
+			"dragondrop/desktop/blockly/src/generators/c/arduino.js",
+			"dragondrop/desktop/blockly/src/generators/c/arduino_serial.js",
+			"dragondrop/desktop/blockly/src/generators/c/arduino_servo.js",
+			"dragondrop/desktop/blockly/src/generators/c/arduino_eeprom.js",
+			"dragondrop/desktop/blockly/src/generators/c/arduino_string.js",
+			"dragondrop/desktop/blockly/src/generators/c/wink.js",
+			"dragondrop/desktop/blockly/src/generators/c/ringo.js"
+	
+		],
+       
+        "includePattern": ".+\\.js(doc)?$",
+        "excludePattern": "(^|\\/|\\\\)_"
+    },
+    "plugins": ["block.js", "plugins/markdown"],
+	"templates": {
+    
+  },
+    "templates": {
+		"logoFile": "",
+		"cleverLinks": false,
+		"monospaceLinks": false,
+		"dateFormat": "ddd MMM Do YYYY",
+		"outputSourceFiles": false,
+		"outputSourcePath": false,
+		"systemName": "DragonDrop",
+		"footer": "",
+		"copyright": "© 2018 DigiPen, All Rights Reserved.",
+		"navType": "vertical",
+		"theme": "cosmo",
+		"linenums": true,
+		"collapseSymbols": false,
+		"inverseNav": true,
+		"protocol": "html://",
+		"methodHeadingReturns": false,
+        "cleverLinks": false,
+        "monospaceLinks": false,
+		"default": {
+			"staticFiles": {
+			"include": ["./dragondrop/desktop/static", "./dragondrop/desktop/blockly/src/msg/messages.js", "./dragondrop/desktop/background.png"]
+			}
+		}
+    },
+	"opts": {
+		"recurse":true,
+		"destination": "dragondrop_blocks_docs"
+	}
+}
