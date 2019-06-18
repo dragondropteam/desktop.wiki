@@ -49,6 +49,8 @@ This only needs to be tested on a single platform.
         http://localhost:\<port\>/desktop/tests/playground.html in
         Chrome, Firefox, or Vivaldi (do not use Internet Explorer)
         replace \<port\> with the port output from the spaghetti call
+UPDATED URL: <http://localhost:5000/desktop/blockly/src/tests/playground.html>
+
     4.  This will land you on the Testing Playground Page  
         ![](attachments/631570433/631832580.png?height=250){height="250"}
     5.  Note the drop down in the top left titled Toolbox. For each
