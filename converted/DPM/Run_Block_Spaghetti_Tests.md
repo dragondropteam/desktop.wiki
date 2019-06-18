@@ -13,6 +13,8 @@ automated testing of block creation and movement.
 3.  Navigate to the following URL in your web
     browser  <http://localhost:5000/desktop/tests/playground.html>
 
+UPDATED URL: <http://localhost:5000/desktop/blockly/src/tests/playground.html>
+
   
 
 ## Related articles
